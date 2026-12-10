@@ -24,8 +24,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lym29.github.io/FReSH/">Project Page</a> &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2611.36957">arXiv</a>
+  <a href="https://arxiv.org/abs/2611.36957"><img src="https://img.shields.io/badge/arXiv-2611.36957-brightgreen?style=flat-square" alt="arXiv 2611.36957"></a>
+  <a href="https://lym29.github.io/FReSH/"><img src="https://img.shields.io/badge/Project%20Page-Visit-blue?style=flat-square" alt="Project Page"></a>
 </p>
 
 <p align="center">
