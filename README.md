@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://lym29.github.io/FReSH/">
-    <img src="https://lym29.github.io/FReSH/assets/teaser.png" alt="FReSH teaser showing metric-scale scene and hand reconstruction from sparse, uncalibrated videos" width="100%">
+    <img src="https://lym29.github.io/FReSH/assets/teaser-readme.webp" alt="FReSH teaser showing metric-scale scene and hand reconstruction from sparse, uncalibrated videos" width="100%">
   </a>
 </p>
 
